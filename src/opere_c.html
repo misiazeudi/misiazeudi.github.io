@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Opere C · Patric Boetschi</title>
-<link rel="stylesheet" href="../assets/css/menu.css">
+<link rel="stylesheet" href="../assets/css/menu.css?v=4">
 <style>
 body {margin:0;padding:94px 4vw 32px;background:#000;color:white;font-family:"Book Antiqua","Palatino Linotype",Palatino,Georgia,serif}
 button {font-family:inherit}
@@ -13,6 +13,13 @@ button {font-family:inherit}
 .grid-container + .grid-container {margin-top:clamp(48px,10vw,150px)}
 .grid-container img {width:100%;height:auto;display:block;cursor:zoom-in}
 @media(max-width:700px) {.grid-container {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media (max-width: 900px), (pointer:coarse) {
+  #menu-toggle {width:56px;height:56px;font-size:32px;display:grid;place-items:center}
+  #side-menu {width:min(360px,92vw);padding:88px 24px 28px}
+  #side-menu a, #side-menu summary {font-size:21px}
+  #side-menu .submenu a, #side-menu .submenu summary {font-size:18px}
+  #menu-close {font-size:38px;left:24px}
+}
 </style>
 </head>
 <body>
@@ -121,6 +128,6 @@ button {font-family:inherit}
   </div>
 </main>
 <script src="../assets/js/menu.js"></script>
-<script src="../assets/js/galleria.js"></script>
+<script src="../assets/js/galleria.js?v=4"></script>
 </body>
 </html>
