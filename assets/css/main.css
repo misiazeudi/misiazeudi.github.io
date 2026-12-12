@@ -3350,3 +3350,201 @@ input, select, textarea {
         opacity: 0 !important;
         background: none !important;
       }
+
+/* Nasconde l'intero footer */
+#footer {
+    display: none;
+}
+
+/* Poesia */
+.poesia {
+    text-align: center;
+    margin: 30px auto 50px;
+}
+
+.poesia p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Autore della poesia */
+.poesia .autore {
+    display: block;
+    font-size: 17px;
+    font-weight: 400;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+/* Linea divisoria */
+.separatore {
+    width: 80px;
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 45px auto;
+}
+
+/* Biografia */
+.biografia {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #777;
+    text-align: center;
+}
+
+/* Centrare il pulsante */
+#one .actions {
+    justify-content: center;
+}
+
+/* Adattamento per telefono */
+@media screen and (max-width: 736px) {
+
+    .poesia p {
+        font-size: 22px;
+        line-height: 1.6;
+    }
+
+    .poesia .autore {
+        font-size: 15px;
+    }
+
+    .biografia {
+        font-size: 16px;
+    }
+}
+
+/* =====================================
+   GALLERIA INCIPIT
+   ===================================== */
+
+   #incipit h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+}
+
+/* Galleria Masonry */
+
+.galleria-incipit {
+    column-count: 3;
+    column-gap: 35px;
+}
+
+/* Singola opera */
+
+.disegno {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 45px;
+    break-inside: avoid;
+    vertical-align: top;
+}
+
+/* Link dell'immagine */
+
+.disegno a {
+    display: block;
+    border: none;
+    text-decoration: none;
+}
+
+/* Immagine con proporzioni originali */
+
+.disegno img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    cursor: zoom-in;
+    transition: opacity 0.3s ease;
+}
+
+/* Effetto al passaggio del mouse */
+
+.disegno img:hover {
+    opacity: 0.8;
+}
+
+/* Didascalia */
+
+.disegno figcaption {
+    margin-top: 12px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Titolo */
+
+.titolo-opera {
+    display: block;
+    font-size: 17px;
+    font-weight: 400;
+    color: #555;
+    letter-spacing: 0.5px;
+}
+
+/* Anno */
+
+.anno-opera {
+    display: block;
+    font-size: 14px;
+    color: #999;
+    margin-top: 3px;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1100px) {
+
+    .galleria-incipit {
+        column-count: 2;
+        column-gap: 25px;
+    }
+
+}
+
+/* Telefono */
+
+@media screen and (max-width: 600px) {
+
+    .galleria-incipit {
+        column-count: 1;
+    }
+
+    .disegno {
+        margin-bottom: 40px;
+    }
+
+}
+
+/* =====================================
+   FONT GLOBALE DEL SITO
+   ===================================== */
+
+   body,
+   button,
+   input,
+   textarea,
+   select,
+   h1, h2, h3, h4, h5, h6,
+   p,
+   a,
+   li,
+   summary,
+   figcaption,
+   blockquote,
+   strong,
+   em {
+	   font-family: "Book Antiqua", "Palatino Linotype",
+					Palatino, Georgia, serif !important;
+   }

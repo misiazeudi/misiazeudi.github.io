@@ -1,0 +1,168 @@
+/* Icona hamburger */
+#menu-toggle {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 10000;
+    background: white;
+    color: #333;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#menu-toggle:hover {
+    background: #eeeeee;
+}
+
+/* Barra laterale */
+#side-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: min(320px, 85vw);
+    height: 100%;
+    background: white;
+    z-index: 10002;
+    padding: 90px 35px 40px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.4s ease, visibility 0.4s;
+}
+
+/* Menu aperto */
+#side-menu.open {
+    transform: translateX(0);
+    visibility: visible;
+    box-shadow: 5px 0 25px rgba(0,0,0,0.12);
+}
+
+/* Icona per chiudere */
+#menu-close {
+    position: absolute;
+    top: 25px;
+    left: 35px;
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: #333;
+    font-size: 32px;
+    padding: 0;
+    height: auto;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Voci del menu */
+#side-menu a,
+#side-menu summary {
+    display: block;
+    color: #333;
+    font-size: 19px;
+    font-weight: 400;
+    padding: 12px 0;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#side-menu a:hover,
+#side-menu summary:hover {
+    color: #49bf9d;
+}
+
+/* Sottomenu */
+#side-menu .submenu {
+    padding-left: 20px;
+}
+
+#side-menu .submenu a,
+#side-menu .submenu summary {
+    font-size: 16px;
+    color: #777;
+    padding: 7px 0;
+}
+
+#side-menu .submenu a:hover,
+#side-menu .submenu summary:hover {
+    color: #49bf9d;
+}
+
+/* Frecce dei sottomenu */
+#side-menu summary {
+    list-style: none;
+}
+
+#side-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+#side-menu summary::after {
+    content: "＋";
+    float: right;
+    font-weight: 300;
+}
+
+#side-menu details[open] > summary::after {
+    content: "−";
+}
+
+/* Sfondo leggermente oscurato */
+#menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    z-index: 10001;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+#menu-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Disposizione verticale del menu */
+#side-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Foto e nome dell'artista */
+.menu-artist {
+    margin-top: auto;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Foto circolare */
+.menu-artist img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Nome dell'artista */
+.menu-artist h2 {
+    margin: 15px 0 0 0;
+    font-size: 20px;
+    font-weight: 400;
+    color: #333;
+    letter-spacing: 1px;
+}
+

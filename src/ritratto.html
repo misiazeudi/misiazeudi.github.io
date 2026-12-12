@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritratto di mio padre · Patric Boetschi</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/menu.css" />
+    <style>
+body.ritratto {background:white;color:#333;margin:0;font-family:"Book Antiqua","Palatino Linotype",Palatino,Georgia,serif}
+#ritratto {
+    box-sizing:content-box;
+    max-width:750px;
+    margin:auto;
+    padding:6rem clamp(1.2rem,5vw,4rem) 4rem;
+    font:normal 400 clamp(17px,1rem + .25vw,20px)/1.65 "Book Antiqua","Palatino Linotype",Palatino,Georgia,serif;
+    overflow-wrap:anywhere;
+}
+#ritratto h1 {font:inherit;font-size:clamp(30px,4vw,40px);text-align:center;letter-spacing:.04em;color:#292929;margin:0 0 1.25em}
+#ritratto p {margin:0 0 1.25em; font:inherit; color:inherit}
+#ritratto .soli {display:block; width:100%; max-width:540px; margin:2em auto}
+#ritratto .soli[hidden] {display:none}
+#ritratto .finale {text-align:center; font-size:1.2em; line-height:1.5; margin:2.6em auto 1.4em; text-wrap:balance}
+#ritratto .finale::before {content:""; display:block; width:76px; margin:0 auto 1.7em; border-top:1px solid #bbb}
+#ritratto .firma {text-align:right; font-style:italic; color:#555}
+#ritratto .ritorno {text-align:center; margin:3em 0 0; padding-top:1.5em; border-top:1px solid #ddd}
+#ritratto .ritorno a {color:#444; text-decoration:underline; border:0}
+    </style>
+</head>
+<body class="ritratto">
+<main id="ritratto">
+  <article>
+    <h1>Ritratto di mio padre</h1>
+    
+    <p>In cucina, seduto al tavolo, c’è un uomo sulla cinquantina. Qualche ciuffo bianco nella barba e gli occhi chiari. Legge le notizie mentre mangia un miscuglio di muesli, yogurt, noci, prugne (se è estate, cachi se è inverno) e latte. Poco fa ha fatto dieci minuti di esercizi su un tappetino verdognolo che tiene sotto il divano. Quest’uomo si sveglia alle cinque e quaranta tutte le mattine, nonostante il suo studio di architettura apra alle otto. Se gli chiedi come mai, ti risponde che vuole cominciare a lavorare quando ancora nessuno può disturbarlo.</p>
+
+    <p>Quest’uomo è mio padre ed è incapace di restare fermo.</p>
+
+    <p>Sono cresciuta vedendolo scrivere, leggere e disegnare. L’ho visto lavorare dieci ore di fila, tornare a casa, aggiustare una bicicletta, cucinare e correggermi un compito di matematica. Mi ha trasmesso la passione per l’arte e l’ambizione, forse un po’ ingombrante, di volere sempre di più.</p>
+
+    <p>Tra di noi, scherzando, lo chiamiamo il tuttologo. Può parlarti del Giappone, di politica e di un batterio appena scoperto, il tutto nell’arco degli stessi dieci minuti. <br>
+      Lo si vede, guardandolo bene, che ha la bocca piena di parole. <br>
+      È incapace di non pensare.</p>
+
+    <p>Di alcuni dei disegni raccolti in questo sito ho avuto il privilegio di colorare qualche pezzetto. Del sito, invece, mi sono occupata io.</p>
+
+    <p>Qualche anno fa Diego, mentre mi lamentavo della mia mediocrità, mi ha detto che ognuno di noi è un sole. <br>
+      Per spiegarmi cosa intendesse mi ha fatto un disegno. Non ho ritrovato l’originale<span id="richiamo" hidden>, ma era qualcosa del genere</span>.</p>
+
+    <!-- Il disegno e il richiamo compaiono solo quando il file è disponibile. -->
+    <img class="soli" hidden src="../images/soli.jpg" alt="Soli con raggi di lunghezze diverse e un sole con raggi tutti uguali" onload="this.hidden=false; document.getElementById('richiamo').hidden=false">
+
+    <p>Concettualmente siamo tutti un cerchio circondato da raggi, tanti quanti le cose che sappiamo fare e di lunghezza proporzionale alla nostra abilità nel farle. La maggior parte delle persone ha pochi raggi molto lughi. Un calciatore per esempio - mi ha detto - avrà un unico raggio lunghissimo e tutti gli altri quasi invisibili. <br>
+      La perfezione - ha aggiunto - sta nella simmetria: tanti raggi di uguale lunghezza.</p>
+
+    <p>Mio padre è il sole più simmetrico che io conosca.</p><br>
+    <p class="autore">M.Z.B</p>
+  </article>
+  <p class="ritorno"><a href="../index.html">← Torna alla pagina principale</a></p>
+</main>
+<script src="../assets/js/menu.js"></script>
+</body>
+</html>
