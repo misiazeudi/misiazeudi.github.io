@@ -12,7 +12,6 @@ const disegni = [
     { file: "formichiere091175.jpg", titolo: "Formichiere", anno: "1975" },
     { file: "giullare02.jpg", titolo: "Giullare", anno: "2002" },
     { file: "managua.jpg", titolo: "Managua", anno: "" },
-    { file: "maschera02_1.jpg", titolo: "Maschera", anno: "2002" },
     { file: "maschera02.jpg", titolo: "Maschera", anno: "2002" },
     { file: "necker80.jpg", titolo: "Necker", anno: "1980" },
     { file: "necker81.jpg", titolo: "Necker", anno: "1981" },

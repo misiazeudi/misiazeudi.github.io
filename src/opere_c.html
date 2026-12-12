@@ -1,177 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/menu.css" />
-
-  <meta charset="UTF-8">
-  <style>
-    body {
-      background-color: black;
-      color: white;
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 20px;
-    }
-
-    h1 {
-      text-align: center;
-      margin-bottom: 40px;
-    }
-
-    .grid-container {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-      padding: 0 20px;
-    }
-
-    .grid-container img {
-      width: 100%;
-      height: auto;
-      border: 3px solid
-      object-fit: cover;
-      transition: transform 0.3s;
-      margin-bottom: 100px; /* Spazio tra i blocchi 3x3 */
-    }
-    
-    /* Limita la dimensione dell'immagine per lasciare spazio alle frecce */
-    .lb-image {
-      max-width: 90vw;
-      max-height: 85vh;
-      object-fit: contain;
-    }
-
-    /* Forza visibilità e posizionamento delle frecce */
-    .lightbox .lb-prev,
-    .lightbox .lb-next {
-      display: block !important;
-      z-index: 1100 !important;
-      opacity: 1 !important;
-      top: 50% !important;
-      transform: translateY(-50%);
-      width: 60px;
-      height: 60px;
-    }
-
-    /* Optional: aumenta contrasto delle frecce se invisibili */
-    .lightbox .lb-prev::before,
-    .lightbox .lb-next::before {
-      color: white;
-      font-size: 60px;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opere C · Patric Boetschi</title>
+<link rel="stylesheet" href="../assets/css/menu.css">
+<style>
+body {margin:0;padding:94px 4vw 32px;background:#000;color:white;font-family:"Book Antiqua","Palatino Linotype",Palatino,Georgia,serif}
+button {font-family:inherit}
+#side-menu {color:#333}
+.grid-container {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:center}
+.grid-container + .grid-container {margin-top:clamp(48px,10vw,150px)}
+.grid-container img {width:100%;height:auto;display:block;cursor:zoom-in}
+@media(max-width:700px) {.grid-container {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 </style>
-
-    
-    
-  </style>
 </head>
 <body>
-  
+<main aria-label="Opere C">
   <div class="grid-container">
-    <a href="../images/opere_c/001.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/001.jpg"></a>
-    <a href="../images/opere_c/002.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/002.jpg"></a>
-    <a href="../images/opere_c/003.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/003.jpg"></a>
-    <a href="../images/opere_c/004.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/004.jpg"></a>
-    <a href="../images/opere_c/005.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/005.jpg"></a>
-    <a href="../images/opere_c/006.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/006.jpg"></a>
-    <a href="../images/opere_c/007.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/007.jpg"></a>
-    <a href="../images/opere_c/008.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/008.jpg"></a>
-    <a href="../images/opere_c/009.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/009.jpg"></a>
-    <a href="../images/opere_c/010.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/010.jpg"></a>
-    <a href="../images/opere_c/011.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/011.jpg"></a>
-    <a href="../images/opere_c/012.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/012.jpg"></a>
-    <a href="../images/opere_c/013.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/013.jpg"></a>
-    <a href="../images/opere_c/014.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/014.jpg"></a>
-    <a href="../images/opere_c/015.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/015.jpg"></a>
-    <a href="../images/opere_c/016.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/016.jpg"></a>
-    <a href="../images/opere_c/017.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/017.jpg"></a>
-    <a href="../images/opere_c/018.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/018.jpg"></a>
-    <a href="../images/opere_c/019.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/019.jpg"></a>
-    <a href="../images/opere_c/020.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/020.jpg"></a>
-    <a href="../images/opere_c/021.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/021.jpg"></a>
-    <a href="../images/opere_c/022.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/022.jpg"></a>
-    <a href="../images/opere_c/023.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/023.jpg"></a>
-    <a href="../images/opere_c/024.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/024.jpg"></a>
-    <a href="../images/opere_c/025.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/025.jpg"></a>
-    <a href="../images/opere_c/026.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/026.jpg"></a>
-    <a href="../images/opere_c/027.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/027.jpg"></a>
-    <a href="../images/opere_c/028.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/028.jpg"></a>
-    <a href="../images/opere_c/029.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/029.jpg"></a>
-    <a href="../images/opere_c/030.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/030.jpg"></a>
-    <a href="../images/opere_c/031.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/031.jpg"></a>
-    <a href="../images/opere_c/032.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/032.jpg"></a>
-    <a href="../images/opere_c/033.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/033.jpg"></a>
-    <a href="../images/opere_c/034.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/034.jpg"></a>
-    <a href="../images/opere_c/035.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/035.jpg"></a>
-    <a href="../images/opere_c/036.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/036.jpg"></a>
-    <a href="../images/opere_c/037.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/037.jpg"></a>
-    <a href="../images/opere_c/038.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/038.jpg"></a>
-    <a href="../images/opere_c/039.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/039.jpg"></a>
-    <a href="../images/opere_c/040.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/040.jpg"></a>
-    <a href="../images/opere_c/041.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/041.jpg"></a>
-    <a href="../images/opere_c/042.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/042.jpg"></a>
-    <a href="../images/opere_c/043.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/043.jpg"></a>
-    <a href="../images/opere_c/044.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/044.jpg"></a>
-    <a href="../images/opere_c/045.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/045.jpg"></a>
-    <a href="../images/opere_c/046.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/046.jpg"></a>
-    <a href="../images/opere_c/047.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/047.jpg"></a>
-    <a href="../images/opere_c/048.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/048.jpg"></a>
-    <a href="../images/opere_c/049.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/049.jpg"></a>
-    <a href="../images/opere_c/050.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/050.jpg"></a>
-    <a href="../images/opere_c/051.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/051.jpg"></a>
-    <a href="../images/opere_c/052.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/052.jpg"></a>
-    <a href="../images/opere_c/053.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/053.jpg"></a>
-    <a href="../images/opere_c/054.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/054.jpg"></a>
-    <a href="../images/opere_c/055.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/055.jpg"></a>
-    <a href="../images/opere_c/056.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/056.jpg"></a>
-    <a href="../images/opere_c/057.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/057.jpg"></a>
-    <a href="../images/opere_c/058.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/058.jpg"></a>
-    <a href="../images/opere_c/059.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/059.jpg"></a>
-    <a href="../images/opere_c/060.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/060.jpg"></a>
-    <a href="../images/opere_c/061.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/061.jpg"></a>
-    <a href="../images/opere_c/062.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/062.jpg"></a>
-    <a href="../images/opere_c/063.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/063.jpg"></a>
-    <a href="../images/opere_c/064.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/064.jpg"></a>
-    <a href="../images/opere_c/065.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/065.jpg"></a>
-    <a href="../images/opere_c/066.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/066.jpg"></a>
-    <a href="../images/opere_c/067.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/067.jpg"></a>
-    <a href="../images/opere_c/068.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/068.jpg"></a>
-    <a href="../images/opere_c/069.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/069.jpg"></a>
-    <a href="../images/opere_c/070.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/070.jpg"></a>
-    <a href="../images/opere_c/071.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/071.jpg"></a>
-    <a href="../images/opere_c/072.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/072.jpg"></a>
-    <a href="../images/opere_c/073.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/073.jpg"></a>
-    <a href="../images/opere_c/074.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/074.jpg"></a>
-    <a href="../images/opere_c/075.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/075.jpg"></a>
-    <a href="../images/opere_c/076.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/076.jpg"></a>
-    <a href="../images/opere_c/077.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/077.jpg"></a>
-    <a href="../images/opere_c/078.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/078.jpg"></a>
-    <a href="../images/opere_c/079.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/079.jpg"></a>
-    <a href="../images/opere_c/080.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/080.jpg"></a>
-    <a href="../images/opere_c/081.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/081.jpg"></a>
-    <a href="../images/opere_c/082.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/082.jpg"></a>
-    <a href="../images/opere_c/083.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/083.jpg"></a>
-    <a href="../images/opere_c/084.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/084.jpg"></a>
-    <a href="../images/opere_c/0085.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/0085.jpg"></a>
-    <a href="../images/opere_c/0086.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/0086.jpg"></a>
-    <a href="../images/opere_c/0087.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/0087.jpg"></a>
-    <a href="../images/opere_c/0088.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/0088.jpg"></a>
-    <a href="../images/opere_c/0089.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/0089.jpg"></a>
-    <a href="../images/opere_c/090.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/090.jpg"></a>
-    <a href="../images/opere_c/091.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/091.jpg"></a>
-    <a href="../images/opere_c/092.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/092.jpg"></a>
-    <a href="../images/opere_c/093.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/093.jpg"></a>
-    <a href="../images/opere_c/094.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/094.jpg"></a>
-    <a href="../images/opere_c/095.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/095.jpg"></a>
-    <a href="../images/opere_c/096.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/096.jpg"></a>
-    <a href="../images/opere_c/097.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/097.jpg"></a>
-    <a href="../images/opere_c/098.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/098.jpg"></a>
-    <a href="../images/opere_c/099.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/099.jpg"></a>
-    <a href="../images/opere_c/100.jpg" data-lightbox="galleria-opere"><img src="../images/opere_c/100.jpg"></a>
+    <a href="../images/opere_c/001.jpg"><img loading="lazy" src="../images/opere_c/001.jpg" alt="Opere C, 1"></a>
+    <a href="../images/opere_c/002.jpg"><img loading="lazy" src="../images/opere_c/002.jpg" alt="Opere C, 2"></a>
+    <a href="../images/opere_c/003.jpg"><img loading="lazy" src="../images/opere_c/003.jpg" alt="Opere C, 3"></a>
+    <a href="../images/opere_c/004.jpg"><img loading="lazy" src="../images/opere_c/004.jpg" alt="Opere C, 4"></a>
+    <a href="../images/opere_c/005.jpg"><img loading="lazy" src="../images/opere_c/005.jpg" alt="Opere C, 5"></a>
+    <a href="../images/opere_c/006.jpg"><img loading="lazy" src="../images/opere_c/006.jpg" alt="Opere C, 6"></a>
+    <a href="../images/opere_c/007.jpg"><img loading="lazy" src="../images/opere_c/007.jpg" alt="Opere C, 7"></a>
+    <a href="../images/opere_c/008.jpg"><img loading="lazy" src="../images/opere_c/008.jpg" alt="Opere C, 8"></a>
+    <a href="../images/opere_c/009.jpg"><img loading="lazy" src="../images/opere_c/009.jpg" alt="Opere C, 9"></a>
+    <a href="../images/opere_c/010.jpg"><img loading="lazy" src="../images/opere_c/010.jpg" alt="Opere C, 10"></a>
+    <a href="../images/opere_c/011.jpg"><img loading="lazy" src="../images/opere_c/011.jpg" alt="Opere C, 11"></a>
+    <a href="../images/opere_c/012.jpg"><img loading="lazy" src="../images/opere_c/012.jpg" alt="Opere C, 12"></a>
+    <a href="../images/opere_c/013.jpg"><img loading="lazy" src="../images/opere_c/013.jpg" alt="Opere C, 13"></a>
+    <a href="../images/opere_c/014.jpg"><img loading="lazy" src="../images/opere_c/014.jpg" alt="Opere C, 14"></a>
+    <a href="../images/opere_c/015.jpg"><img loading="lazy" src="../images/opere_c/015.jpg" alt="Opere C, 15"></a>
+    <a href="../images/opere_c/016.jpg"><img loading="lazy" src="../images/opere_c/016.jpg" alt="Opere C, 16"></a>
+    <a href="../images/opere_c/017.jpg"><img loading="lazy" src="../images/opere_c/017.jpg" alt="Opere C, 17"></a>
+    <a href="../images/opere_c/018.jpg"><img loading="lazy" src="../images/opere_c/018.jpg" alt="Opere C, 18"></a>
+    <a href="../images/opere_c/019.jpg"><img loading="lazy" src="../images/opere_c/019.jpg" alt="Opere C, 19"></a>
+    <a href="../images/opere_c/020.jpg"><img loading="lazy" src="../images/opere_c/020.jpg" alt="Opere C, 20"></a>
+    <a href="../images/opere_c/021.jpg"><img loading="lazy" src="../images/opere_c/021.jpg" alt="Opere C, 21"></a>
+    <a href="../images/opere_c/022.jpg"><img loading="lazy" src="../images/opere_c/022.jpg" alt="Opere C, 22"></a>
+    <a href="../images/opere_c/023.jpg"><img loading="lazy" src="../images/opere_c/023.jpg" alt="Opere C, 23"></a>
+    <a href="../images/opere_c/024.jpg"><img loading="lazy" src="../images/opere_c/024.jpg" alt="Opere C, 24"></a>
+    <a href="../images/opere_c/025.jpg"><img loading="lazy" src="../images/opere_c/025.jpg" alt="Opere C, 25"></a>
+    <a href="../images/opere_c/026.jpg"><img loading="lazy" src="../images/opere_c/026.jpg" alt="Opere C, 26"></a>
+    <a href="../images/opere_c/027.jpg"><img loading="lazy" src="../images/opere_c/027.jpg" alt="Opere C, 27"></a>
+    <a href="../images/opere_c/028.jpg"><img loading="lazy" src="../images/opere_c/028.jpg" alt="Opere C, 28"></a>
+    <a href="../images/opere_c/029.jpg"><img loading="lazy" src="../images/opere_c/029.jpg" alt="Opere C, 29"></a>
+    <a href="../images/opere_c/030.jpg"><img loading="lazy" src="../images/opere_c/030.jpg" alt="Opere C, 30"></a>
+    <a href="../images/opere_c/031.jpg"><img loading="lazy" src="../images/opere_c/031.jpg" alt="Opere C, 31"></a>
+    <a href="../images/opere_c/032.jpg"><img loading="lazy" src="../images/opere_c/032.jpg" alt="Opere C, 32"></a>
+    <a href="../images/opere_c/033.jpg"><img loading="lazy" src="../images/opere_c/033.jpg" alt="Opere C, 33"></a>
+    <a href="../images/opere_c/034.jpg"><img loading="lazy" src="../images/opere_c/034.jpg" alt="Opere C, 34"></a>
+    <a href="../images/opere_c/035.jpg"><img loading="lazy" src="../images/opere_c/035.jpg" alt="Opere C, 35"></a>
+    <a href="../images/opere_c/036.jpg"><img loading="lazy" src="../images/opere_c/036.jpg" alt="Opere C, 36"></a>
+    <a href="../images/opere_c/037.jpg"><img loading="lazy" src="../images/opere_c/037.jpg" alt="Opere C, 37"></a>
+    <a href="../images/opere_c/038.jpg"><img loading="lazy" src="../images/opere_c/038.jpg" alt="Opere C, 38"></a>
+    <a href="../images/opere_c/039.jpg"><img loading="lazy" src="../images/opere_c/039.jpg" alt="Opere C, 39"></a>
+    <a href="../images/opere_c/040.jpg"><img loading="lazy" src="../images/opere_c/040.jpg" alt="Opere C, 40"></a>
+    <a href="../images/opere_c/041.jpg"><img loading="lazy" src="../images/opere_c/041.jpg" alt="Opere C, 41"></a>
+    <a href="../images/opere_c/042.jpg"><img loading="lazy" src="../images/opere_c/042.jpg" alt="Opere C, 42"></a>
+    <a href="../images/opere_c/043.jpg"><img loading="lazy" src="../images/opere_c/043.jpg" alt="Opere C, 43"></a>
+    <a href="../images/opere_c/044.jpg"><img loading="lazy" src="../images/opere_c/044.jpg" alt="Opere C, 44"></a>
+    <a href="../images/opere_c/045.jpg"><img loading="lazy" src="../images/opere_c/045.jpg" alt="Opere C, 45"></a>
+    <a href="../images/opere_c/046.jpg"><img loading="lazy" src="../images/opere_c/046.jpg" alt="Opere C, 46"></a>
+    <a href="../images/opere_c/047.jpg"><img loading="lazy" src="../images/opere_c/047.jpg" alt="Opere C, 47"></a>
+    <a href="../images/opere_c/048.jpg"><img loading="lazy" src="../images/opere_c/048.jpg" alt="Opere C, 48"></a>
+    <a href="../images/opere_c/049.jpg"><img loading="lazy" src="../images/opere_c/049.jpg" alt="Opere C, 49"></a>
+    <a href="../images/opere_c/050.jpg"><img loading="lazy" src="../images/opere_c/050.jpg" alt="Opere C, 50"></a>
+    <a href="../images/opere_c/051.jpg"><img loading="lazy" src="../images/opere_c/051.jpg" alt="Opere C, 51"></a>
+    <a href="../images/opere_c/052.jpg"><img loading="lazy" src="../images/opere_c/052.jpg" alt="Opere C, 52"></a>
+    <a href="../images/opere_c/053.jpg"><img loading="lazy" src="../images/opere_c/053.jpg" alt="Opere C, 53"></a>
+    <a href="../images/opere_c/054.jpg"><img loading="lazy" src="../images/opere_c/054.jpg" alt="Opere C, 54"></a>
+    <a href="../images/opere_c/055.jpg"><img loading="lazy" src="../images/opere_c/055.jpg" alt="Opere C, 55"></a>
+    <a href="../images/opere_c/056.jpg"><img loading="lazy" src="../images/opere_c/056.jpg" alt="Opere C, 56"></a>
+    <a href="../images/opere_c/057.jpg"><img loading="lazy" src="../images/opere_c/057.jpg" alt="Opere C, 57"></a>
+    <a href="../images/opere_c/058.jpg"><img loading="lazy" src="../images/opere_c/058.jpg" alt="Opere C, 58"></a>
+    <a href="../images/opere_c/059.jpg"><img loading="lazy" src="../images/opere_c/059.jpg" alt="Opere C, 59"></a>
+    <a href="../images/opere_c/060.jpg"><img loading="lazy" src="../images/opere_c/060.jpg" alt="Opere C, 60"></a>
+    <a href="../images/opere_c/061.jpg"><img loading="lazy" src="../images/opere_c/061.jpg" alt="Opere C, 61"></a>
+    <a href="../images/opere_c/062.jpg"><img loading="lazy" src="../images/opere_c/062.jpg" alt="Opere C, 62"></a>
+    <a href="../images/opere_c/063.jpg"><img loading="lazy" src="../images/opere_c/063.jpg" alt="Opere C, 63"></a>
+    <a href="../images/opere_c/064.jpg"><img loading="lazy" src="../images/opere_c/064.jpg" alt="Opere C, 64"></a>
+    <a href="../images/opere_c/065.jpg"><img loading="lazy" src="../images/opere_c/065.jpg" alt="Opere C, 65"></a>
+    <a href="../images/opere_c/066.jpg"><img loading="lazy" src="../images/opere_c/066.jpg" alt="Opere C, 66"></a>
+    <a href="../images/opere_c/067.jpg"><img loading="lazy" src="../images/opere_c/067.jpg" alt="Opere C, 67"></a>
+    <a href="../images/opere_c/068.jpg"><img loading="lazy" src="../images/opere_c/068.jpg" alt="Opere C, 68"></a>
+    <a href="../images/opere_c/069.jpg"><img loading="lazy" src="../images/opere_c/069.jpg" alt="Opere C, 69"></a>
+    <a href="../images/opere_c/070.jpg"><img loading="lazy" src="../images/opere_c/070.jpg" alt="Opere C, 70"></a>
+    <a href="../images/opere_c/071.jpg"><img loading="lazy" src="../images/opere_c/071.jpg" alt="Opere C, 71"></a>
+    <a href="../images/opere_c/072.jpg"><img loading="lazy" src="../images/opere_c/072.jpg" alt="Opere C, 72"></a>
+    <a href="../images/opere_c/073.jpg"><img loading="lazy" src="../images/opere_c/073.jpg" alt="Opere C, 73"></a>
+    <a href="../images/opere_c/074.jpg"><img loading="lazy" src="../images/opere_c/074.jpg" alt="Opere C, 74"></a>
+    <a href="../images/opere_c/075.jpg"><img loading="lazy" src="../images/opere_c/075.jpg" alt="Opere C, 75"></a>
+    <a href="../images/opere_c/076.jpg"><img loading="lazy" src="../images/opere_c/076.jpg" alt="Opere C, 76"></a>
+    <a href="../images/opere_c/077.jpg"><img loading="lazy" src="../images/opere_c/077.jpg" alt="Opere C, 77"></a>
+    <a href="../images/opere_c/078.jpg"><img loading="lazy" src="../images/opere_c/078.jpg" alt="Opere C, 78"></a>
+    <a href="../images/opere_c/079.jpg"><img loading="lazy" src="../images/opere_c/079.jpg" alt="Opere C, 79"></a>
+    <a href="../images/opere_c/080.jpg"><img loading="lazy" src="../images/opere_c/080.jpg" alt="Opere C, 80"></a>
+    <a href="../images/opere_c/081.jpg"><img loading="lazy" src="../images/opere_c/081.jpg" alt="Opere C, 81"></a>
+    <a href="../images/opere_c/082.jpg"><img loading="lazy" src="../images/opere_c/082.jpg" alt="Opere C, 82"></a>
+    <a href="../images/opere_c/083.jpg"><img loading="lazy" src="../images/opere_c/083.jpg" alt="Opere C, 83"></a>
+    <a href="../images/opere_c/084.jpg"><img loading="lazy" src="../images/opere_c/084.jpg" alt="Opere C, 84"></a>
+    <a href="../images/opere_c/0085.jpg"><img loading="lazy" src="../images/opere_c/0085.jpg" alt="Opere C, 85"></a>
+    <a href="../images/opere_c/0086.jpg"><img loading="lazy" src="../images/opere_c/0086.jpg" alt="Opere C, 86"></a>
+    <a href="../images/opere_c/0087.jpg"><img loading="lazy" src="../images/opere_c/0087.jpg" alt="Opere C, 87"></a>
+    <a href="../images/opere_c/0088.jpg"><img loading="lazy" src="../images/opere_c/0088.jpg" alt="Opere C, 88"></a>
+    <a href="../images/opere_c/0089.jpg"><img loading="lazy" src="../images/opere_c/0089.jpg" alt="Opere C, 89"></a>
+    <a href="../images/opere_c/090.jpg"><img loading="lazy" src="../images/opere_c/090.jpg" alt="Opere C, 90"></a>
+    <a href="../images/opere_c/091.jpg"><img loading="lazy" src="../images/opere_c/091.jpg" alt="Opere C, 91"></a>
+    <a href="../images/opere_c/092.jpg"><img loading="lazy" src="../images/opere_c/092.jpg" alt="Opere C, 92"></a>
+    <a href="../images/opere_c/093.jpg"><img loading="lazy" src="../images/opere_c/093.jpg" alt="Opere C, 93"></a>
+    <a href="../images/opere_c/094.jpg"><img loading="lazy" src="../images/opere_c/094.jpg" alt="Opere C, 94"></a>
+    <a href="../images/opere_c/095.jpg"><img loading="lazy" src="../images/opere_c/095.jpg" alt="Opere C, 95"></a>
+    <a href="../images/opere_c/096.jpg"><img loading="lazy" src="../images/opere_c/096.jpg" alt="Opere C, 96"></a>
+    <a href="../images/opere_c/097.jpg"><img loading="lazy" src="../images/opere_c/097.jpg" alt="Opere C, 97"></a>
+    <a href="../images/opere_c/098.jpg"><img loading="lazy" src="../images/opere_c/098.jpg" alt="Opere C, 98"></a>
+    <a href="../images/opere_c/099.jpg"><img loading="lazy" src="../images/opere_c/099.jpg" alt="Opere C, 99"></a>
+    <a href="../images/opere_c/100.jpg"><img loading="lazy" src="../images/opere_c/100.jpg" alt="Opere C, 100"></a>
   </div>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
-  <script src="../assets/js/menu.js"></script>
-
+</main>
+<script src="../assets/js/menu.js"></script>
+<script src="../assets/js/galleria.js"></script>
 </body>
 </html>

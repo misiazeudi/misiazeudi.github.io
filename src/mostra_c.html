@@ -1,48 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <link rel="stylesheet" href="../assets/css/menu.css" />
-  <style>
-    body {
-      background-color: black;
-      color: white;
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 20px;
-    }
-
-    h1 {
-      text-align: center;
-      margin-bottom: 40px;
-    }
-
-    .grid-container {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr); /* 3 colonne fisse */
-      gap: 20px;
-      margin-bottom: 150px; /* Spazio tra i blocchi 3x3 */
-    }
-
-    .grid-container img {
-      width: 100%;
-      height: auto;
-      border: 3px solid
-      object-fit: cover;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostra C · Patric Boetschi</title>
+<link rel="stylesheet" href="../assets/css/menu.css">
+<style>
+body {margin:0;padding:94px 4vw 32px;background:#000;color:white;font-family:"Book Antiqua","Palatino Linotype",Palatino,Georgia,serif}
+button {font-family:inherit}
+#side-menu {color:#333}
+.grid-container {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:center}
+.grid-container + .grid-container {margin-top:clamp(48px,10vw,150px)}
+.grid-container img {width:100%;height:auto;display:block;cursor:zoom-in}
+@media(max-width:700px) {.grid-container {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
 </head>
 <body>
-    <div class="grid-container">
-        <img src="../images/mostra_c/142.jpg">
-        <img src="../images/mostra_c/150.jpg">
-        <img src="../images/mostra_c/141.jpg">
-        <img src="../images/mostra_c/147.jpg">
-        <img src="../images/mostra_c/151.jpg">
-        <img src="../images/mostra_c/IMG_4709.jpg">
-
-
-    </div>
-    <script src="../assets/js/menu.js"></script>
+<main aria-label="Mostra C">
+  <div class="grid-container">
+    <a href="../images/mostra_c/142.JPG"><img loading="lazy" src="../images/mostra_c/142.JPG" alt="Mostra C, 1"></a>
+    <a href="../images/mostra_c/150.JPG"><img loading="lazy" src="../images/mostra_c/150.JPG" alt="Mostra C, 2"></a>
+    <a href="../images/mostra_c/141.JPG"><img loading="lazy" src="../images/mostra_c/141.JPG" alt="Mostra C, 3"></a>
+    <a href="../images/mostra_c/147.JPG"><img loading="lazy" src="../images/mostra_c/147.JPG" alt="Mostra C, 4"></a>
+    <a href="../images/mostra_c/151.JPG"><img loading="lazy" src="../images/mostra_c/151.JPG" alt="Mostra C, 5"></a>
+    <a href="../images/mostra_c/IMG_4709.jpg"><img loading="lazy" src="../images/mostra_c/IMG_4709.jpg" alt="Mostra C, 6"></a>
+  </div>
+</main>
+<script src="../assets/js/menu.js"></script>
+<script src="../assets/js/galleria.js"></script>
 </body>
 </html>
